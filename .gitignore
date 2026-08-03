@@ -53,3 +53,17 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# IDEs e Editores de Código
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Arquivos de log e SO
+.DS_Store
+Thumbs.db
+*.log
+
+motor_calculo
